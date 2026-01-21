@@ -1,0 +1,55 @@
+import { Dessert } from "./types";
+
+export const DEMO_DESSERTS: Dessert[] = [
+  {
+    id: "d1",
+    title: "Strawberry Cheesecake Cup",
+    mediaType: "image",
+    mediaUrl: "https://images.unsplash.com/photo-1542826438-bd32f43d626f?auto=format&fit=crop&w=1400&q=80",
+    price: "$8",
+    tags: ["cheesecake", "cup", "strawberry"],
+    bakery: {
+      id: "b1",
+      name: "OKC Sweet Spot",
+      city: "Oklahoma City",
+      instagram: "okcsweetspot",
+      phone: "(405) 555-0123",
+      address: "123 Main St, Oklahoma City, OK",
+      website: "https://example.com",
+    },
+  },
+  {
+    id: "d2",
+    title: "Chocolate Chip Cookie Stack",
+    mediaType: "image",
+    mediaUrl: "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1400&q=80",
+    price: "$6",
+    tags: ["cookies", "chocolate"],
+    bakery: {
+      id: "b2",
+      name: "Cookie Lab OKC",
+      city: "Oklahoma City",
+      instagram: "cookielabokc",
+      phone: "(405) 555-0188",
+      address: "456 Sugar Ave, Oklahoma City, OK",
+      website: "https://example.com",
+    },
+  },
+  {
+    id: "d3",
+    title: "Matcha Soft Serve Swirl",
+    mediaType: "video",
+    mediaUrl: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+    price: "$7",
+    tags: ["ice-cream", "matcha"],
+    bakery: {
+      id: "b3",
+      name: "Green Spoon Desserts",
+      city: "Oklahoma City",
+      instagram: "greenspoondesserts",
+      phone: "(405) 555-0101",
+      address: "789 Velvet Rd, Oklahoma City, OK",
+      website: "https://example.com",
+    },
+  },
+];
